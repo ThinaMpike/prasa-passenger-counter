@@ -1,0 +1,73 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  text-align: center; 
+  font-weight: 400;
+  font-size: larger;
+  background-image: url(image/prasa.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh
+}
+
+.card {
+  width: 320px;
+  padding: 2rem;
+  background: #1977BF;
+  opacity: 80%;
+  border-radius: 12px;
+}
+
+
+
+#increment-btn{
+  
+background-color: rgba(16, 139, 221);
+padding: 6px 8px;
+font-weight: bold;
+border: none;
+border-radius: 10px;
+margin-right: 15px;
+  
+}
+
+#save-btn {
+
+background-color: rgb(16, 139, 221);
+padding: 6px 8px;
+font-weight: bold;
+border: none;
+border-radius: 10px;
+}
+
+#increment-btn:hover{
+  cursor: pointer;
+  background: #1B6BA9;
+}
+
+#sava-btn {
+  cursor: pointer;
+  background-color: #1B6BA9;
+}
+
+p{
+  font-size: larger;
+  font-weight: 100;
+  color:black ;
+}
+
+#count-el {
+  font-size: 700;
+  font-weight: bolder;
+}
